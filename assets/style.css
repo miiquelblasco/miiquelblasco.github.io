@@ -90,3 +90,9 @@ th { background: #eaf0fb }
 }
 @media(max-width:410px) { .brand::before { width:24px;height:24px;margin-right:2px }.mast nav { gap:9px }.mast nav a:last-child { padding:.22em .55em }.feature { padding:20px }.article { padding:17px }.thumb { display:none } }
 @media(prefers-reduced-motion:reduce) { * { transition: none !important } }
+
+.feature-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem; margin-top: 1.4rem }
+.feature .read-project { color: white; text-underline-offset: .22em }
+a.demo-button { display: inline-flex; align-items: center; gap: .65em; min-height: 46px; padding: .65em 1.2em; border-radius: 9px; background: #81f3d9; color: #09382f; border: 1px solid #197461; font-weight: 750; text-decoration: none; box-shadow: 0 4px 12px #163f3a24 }
+a.demo-button:hover { background: #b6ffed; color: #09382f }
+a.demo-button:focus-visible { outline: 3px solid #416be0; outline-offset: 3px }
